@@ -1,0 +1,9 @@
+{
+  "name": "frost-launcher",
+  "version": "1.0.0",
+  "description": "Frost Launcher",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build needed'"
+  }
+}
